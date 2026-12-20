@@ -1,0 +1,7 @@
+Step,Check,Finding,Action,Rows before,Rows after
+1,Column structure,"All 16 files contain the 5 required columns, 380 rows each",None needed,6080,6080
+2,Date format,I1_1718 and I1_2526 use month/day/year; the other 14 files use year-month-day,"Parsed dates per file with an explicit format, validated against the season window",6080,6080
+3,Date range validation,"2019/20 ended on 2 Aug 2020 (COVID suspension), outside my first 31 July limit",Extended the allowed window to 31 Aug,6080,6080
+4,Duplicate matches,210 apparent duplicates appeared while dates were missing; 0 after dates were fixed,No rows removed,6080,6080
+5,Goal values and data types,"No missing, negative or non-numeric goals; max 8 home, 7 away; dtypes correct",None needed,6080,6080
+6,Team names,"41 distinct clubs, no spelling variants; every team has 19 home matches per season",No mapping needed,6080,6080
